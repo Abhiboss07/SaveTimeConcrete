@@ -1,0 +1,21 @@
+Source_Page_URL,Target_URL,Anchor_Text,Link_Type,HTTP_Status_Code,Error_Type
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/london/,01LondonComplete London coverage→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/windsor/,02WindsorWindsor & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/maidenhead/,03MaidenheadMaidenhead & nearby areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/slough/,04SloughSlough & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/ascot/,05AscotAscot & local areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/bracknell/,06BracknellBracknell & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/staines-egham/,"07Staines & EghamStaines, Egham & surrounding areas→",Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/west-london-heathrow/,08West London & HeathrowWest London & Heathrow areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/brentwood/,09BrentwoodBrentwood & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/romford/,10RomfordRomford & Havering areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/billericay/,11BillericayBillericay & local areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/basildon/,12BasildonBasildon & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/chelmsford/,13ChelmsfordChelmsford & surrounding areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/areas/dartford-north-kent/,14Dartford & North KentDartford & North Kent areas→,Internal,404,404 Not Found
+https://savetimeconcretemix.com/,https://savetimeconcretemix.com/t&c/,Terms & Conditions,Internal,404,404 Not Found
+https://savetimeconcretemix.com/areas-we-cover/,https://savetimeconcretemix.com/t&c/,Terms & Conditions,Internal,404,404 Not Found
+https://savetimeconcretemix.com/elementor-hf-sitemap.xml,https://savetimeconcretemix.com/elementor-hf/home-2-2/,[XML Sitemap URL],Internal,301,301 Redirect to Homepage
+https://savetimeconcretemix.com/elementor-hf-sitemap.xml,https://savetimeconcretemix.com/elementor-hf/home-2-2-2/,[XML Sitemap URL],Internal,301,301 Redirect to Homepage
+Site-wide Schema JSON-LD,https://savetimeconcretemix.com/wordpress-website/wp-content/uploads/2025/10/savetimeconcrete-logo.jpg,[Schema Logo Image],Internal,404,404 Asset Not Found
+Site-wide Schema JSON-LD,http://localhost/wordpress,[Schema sameAs Profile],Internal,000,Unresolvable Localhost URL in Schema
